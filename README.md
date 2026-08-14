@@ -44,7 +44,8 @@ Trabalho da disciplina de Engenharia de Software Seguro. Os documentos das etapa
 ## 1. Identificação do sistema
 
 - Nome do sistema: Comer-Tchê!
-- Repositório: https://github.com/lucascrodriguess/software-seguro
+- Repositório: https://github.com/comer-tche/software-seguro
+- Código do sistema: https://github.com/comer-tche/comer-tche
 - Justificativa: O sistema foi escolhido por ser uma aplicação amplamente utilizada, que envolve múltiplos tipos de usuários, dados sensíveis e integrações externas.
 
 ### Integrantes e contas do GitHub
