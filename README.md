@@ -40,6 +40,7 @@ Trabalho da disciplina de Engenharia de Software Seguro. Os documentos das etapa
 **Etapa 7 — DevSecOps**
 
 - Seção 20: [Pipeline DevSecOps e condições de bloqueio](roteiros/etapa-7-devsecops.md)
+- Seção 21: [Roteiro do vídeo final](roteiros/etapa-7-video-final.md), com o vídeo em https://www.youtube.com/watch?v=bVAY5JtyTDI
 
 ## 1. Identificação do sistema
 
